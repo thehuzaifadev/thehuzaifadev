@@ -46,7 +46,7 @@ A multi-restaurant SaaS platform, currently in development.
 ---
 
 <div align="center">
-
+<img src="photo.jpg" alt="Huzaifa Khan" width="200">
 **Powered by HK Software**
 
 </div>
