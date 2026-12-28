@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="photo.png" alt="Huzaifa Khan" width="220">
+<img src="photo.png" alt="Huzaifa Khan" width="500">
 
 # Huzaifa Khan
 
