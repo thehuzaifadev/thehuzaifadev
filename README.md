@@ -9,6 +9,8 @@
 **thehuzaifa.dev** · Build • Code • Innovate
 
 [![Website](https://img.shields.io/badge/Website-thehuzaifa.dev-1D4ED8?style=for-the-badge)](https://thehuzaifa.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-thehuzaifa.pages.dev-0F766E?style=for-the-badge)](https://thehuzaifa.pages.dev)
+
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thehuzaifa.dev7@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-thehuzaifa.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/thehuzaifa.dev)
 
